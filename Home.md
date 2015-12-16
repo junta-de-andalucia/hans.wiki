@@ -133,7 +133,7 @@ Contacto
 Eventos
 ==
  
-[Hackfests](https://github.com/junta-de-andalucia/hans/hackFests)
+[Hackfests](https://github.com/junta-de-andalucia/hans/wiki/hackFests)
 
   
 
