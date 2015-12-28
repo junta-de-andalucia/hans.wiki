@@ -2,7 +2,7 @@ Tabla de contenidos
 ==
 
 * [1 HANS: HW Actions & Notifications](#HANS)
- * [1.1 Presentación](#Presentacion)
+ * [1.1 Presentación](#Presentación)
   * [1.1.1 ¿Qué es HANS?](#QueEsHANS)
   * [1.1.2 Arranque](#Arranque)
   *  [1.1.3 Funcionalidades a cubrir](#Funcionalidades)
